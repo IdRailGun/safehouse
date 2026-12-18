@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>詭異求生：安全屋 — 技術支援 / Support</title>
+  <style>
+    :root {
+      --bg: #12100e;
+      --card: #1b1714;
+      --card-soft: #231d19;
+      --border: rgba(196, 138, 88, 0.24);
+      --text: #f0e6da;
+      --sub: #b5a696;
+      --accent: #d9823b;
+      --accent-soft: rgba(217, 130, 59, 0.16);
+      --green: #4fb87d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(ellipse at top, #221914 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 28px 16px 56px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .brand { font-size: 14px; color: var(--sub); letter-spacing: 0.5px; }
+    .lang-bar {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--sub);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #16110e;
+      font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(135deg, #241b16 0%, #171311 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+    }
+    .hero h1 { font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+    .hero p { color: var(--sub); font-size: 15px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .badge {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: #f3c190;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 22px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 17px;
+      color: #f5caa0;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .faq-item { margin-bottom: 14px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q { font-weight: 600; font-size: 15px; margin-bottom: 4px; color: var(--text); }
+    .faq-a { font-size: 14px; color: var(--sub); }
+    .contact-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .mail-link {
+      display: inline-block;
+      color: #16110e;
+      background: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      width: fit-content;
+    }
+    .mail-link:hover { opacity: 0.92; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--sub);
+    }
+    footer a { color: #f3c190; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">SafeHouse iOS · Official Support</div>
+      <div class="lang-bar">
+        <button class="lang-btn active" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button class="lang-btn" onclick="setLang('zh-Hans')">简体中文</button>
+        <button class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- 繁體中文 -->
+    <div data-lang="zh-Hant" class="show">
+      <div class="hero">
+        <h1>詭異求生：安全屋</h1>
+        <p>純單機暗黑文字生存與規則怪談推理遊戲 —— 門外地獄，門內天堂。</p>
+        <div class="badges">
+          <span class="badge">純本地離線單機</span>
+          <span class="badge">全程零廣告</span>
+          <span class="badge">前 10 夜免費試玩</span>
+          <span class="badge">繁體／簡體一鍵切換</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>常見問題（FAQ）</h2>
+        <div class="faq-item">
+          <div class="faq-q">1. 如何切換繁體中文與簡體中文？</div>
+          <div class="faq-a">可在封面右上角、遊戲內「選單」或「存讀檔與設定」頁面隨時一鍵切換，立即生效且不會影響當前存檔。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">2. 換機或重新安裝後，如何恢復已購完整版？</div>
+          <div class="faq-a">請使用同一 Apple ID 登入 App Store，開啟遊戲後進入「存讀檔與設定」頁頂部或「選單」底部，點擊「恢復購買（Restore Purchases）」即可免費恢復完整版權限。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">3. 遊戲存檔保存在哪裡？</div>
+          <div class="faq-a">本遊戲為純單機離線設計，不要求註冊或登入帳號，所有進度（1 個自動存檔 + 3 個手動存檔槽）皆安全保存在您裝置的本地沙盒中。刪除 App 前請留意本地存檔會一併清除。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">4. 遊戲內有廣告或重複課金嗎？</div>
+          <div class="faq-a">全程無任何第三方廣告。您可免費試玩前 10 個夜晚，第 10 夜後僅需一次性的非消耗型買斷即可永久解鎖全篇四階段劇情、副本、詭案推理、深海潛艇與三大真結局。</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>聯絡技術支援</h2>
+        <div class="contact-box">
+          <p class="faq-a">如遇到任何閃退、存檔異常、購買恢復問題或遊玩建議，歡迎隨時來信（請附上您的裝置型號與 iOS 版本，我們會盡快回覆）：</p>
+          <a class="mail-link" href="mailto:wusipinghappy@gmail.com">📧 wusipinghappy@gmail.com</a>
+        </div>
+      </div>
+
+      <footer>
+        <a href="./privacy.html">隱私權政策（Privacy Policy）</a> · © 2026 SafeHouse Game
+      </footer>
+    </div>
+
+    <!-- 简体中文 -->
+    <div data-lang="zh-Hans">
+      <div class="hero">
+        <h1>诡异求生：安全屋</h1>
+        <p>纯单机暗黑文字生存与规则怪谈推理游戏 —— 门外地狱，门内天堂。</p>
+        <div class="badges">
+          <span class="badge">纯本地离线单机</span>
+          <span class="badge">全程零广告</span>
+          <span class="badge">前 10 夜免费试玩</span>
+          <span class="badge">繁体／简体一键切换</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>常见问题（FAQ）</h2>
+        <div class="faq-item">
+          <div class="faq-q">1. 如何切换繁体中文与简体中文？</div>
+          <div class="faq-a">可在封面右上角、游戏内「菜单」或「存读档与设置」页面随时一键切换，立即生效且不会影响当前存档。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">2. 换机或重新安装后，如何恢复已购完整版？</div>
+          <div class="faq-a">请使用同一 Apple ID 登录 App Store，打开游戏后进入「存读档与设置」页顶部或「菜单」底部，点击「恢复购买（Restore Purchases）」即可免费恢复完整版权限。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">3. 游戏存档保存在哪里？</div>
+          <div class="faq-a">本游戏为纯单机离线设计，不要求注册或登录账号，所有进度（1 个自动存档 + 3 个手动存档槽）均安全保存在您设备的本地沙盒中。卸载 App 前请留意本地存档会一并清除。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">4. 游戏内有广告或重复氪金吗？</div>
+          <div class="faq-a">全程无任何第三方广告。您可免费试玩前 10 个夜晚，第 10 夜后仅需一次性的非消耗型买断即可永久解锁全篇四阶段剧情、副本、诡案推理、深海潜艇与三大真结局。</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>联系技术支持</h2>
+        <div class="contact-box">
+          <p class="faq-a">如遇到任何闪退、存档异常、购买恢复问题或游玩建议，欢迎随时来信（请附上您的设备型号与 iOS 版本，我们会尽快回复）：</p>
+          <a class="mail-link" href="mailto:wusipinghappy@gmail.com">📧 wusipinghappy@gmail.com</a>
+        </div>
+      </div>
+
+      <footer>
+        <a href="./privacy.html">隐私政策（Privacy Policy）</a> · © 2026 SafeHouse Game
+      </footer>
+    </div>
+
+    <!-- English -->
+    <div data-lang="en">
+      <div class="hero">
+        <h1>Eerie Survival: Safe House</h1>
+        <p>An offline dark narrative survival &amp; mystery deduction game — Hell outside, haven within.</p>
+        <div class="badges">
+          <span class="badge">100% Offline Single-Player</span>
+          <span class="badge">Zero Ads</span>
+          <span class="badge">First 10 Nights Free</span>
+          <span class="badge">One-Time Unlock</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <div class="faq-q">1. How do I switch between Traditional and Simplified Chinese?</div>
+          <div class="faq-a">Tap the language toggle in the top-right corner of the title screen, or inside the in-game Menu / Saves &amp; Settings page at any time.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">2. How do I restore my Full Version purchase on a new device?</div>
+          <div class="faq-a">Sign in with the same Apple ID, open the game, and tap "Restore Purchases" in the Saves &amp; Settings screen or at the bottom of the in-game Menu.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">3. Where is my save data stored?</div>
+          <div class="faq-a">All game saves (1 auto-save + 3 manual slots) are stored locally on your device. No account registration or internet connection is required.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">4. Are there any ads or recurring charges?</div>
+          <div class="faq-a">No. There are zero third-party ads. The first 10 nights are free to play, and a single one-time non-consumable purchase unlocks the entire game forever.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Contact Support</h2>
+        <div class="contact-box">
+          <p class="faq-a">For bug reports, purchase restoration assistance, or feedback, please email us with your device model and iOS version:</p>
+          <a class="mail-link" href="mailto:wusipinghappy@gmail.com">📧 wusipinghappy@gmail.com</a>
+        </div>
+      </div>
+
+      <footer>
+        <a href="./privacy.html">Privacy Policy</a> · © 2026 SafeHouse Game
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(code) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('show', el.getAttribute('data-lang') === code);
+      });
+      const btns = document.querySelectorAll('.lang-btn');
+      const order = ['zh-Hant', 'zh-Hans', 'en'];
+      btns.forEach((b, i) => b.classList.toggle('active', order[i] === code));
+      document.documentElement.lang = code;
+    }
+  </script>
+</body>
+</html>
